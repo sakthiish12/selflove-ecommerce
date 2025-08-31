@@ -1,0 +1,9 @@
+[deploy]
+startCommand = "npm run start"
+buildCommand = "npm run build"
+
+[build]
+builder = "NIXPACKS"
+
+[variables]
+NODE_ENV = "production"
